@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Full-Stack Designer Bootcamp</title>
+    <meta name="description" content="Get in touch with our team. Contact us for admissions questions, program information, or general inquiries about our Figma bootcamp.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Display:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Full-Stack Designer</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="program.html" class="nav-link">Program</a>
+                <a href="curriculum.html" class="nav-link">Curriculum</a>
+                <a href="instructors.html" class="nav-link">Instructor</a>
+                <a href="tuition.html" class="nav-link">Pricing</a>
+                <a href="admissions.html" class="nav-link">Apply</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Contact Us</h1>
+            <p class="page-subtitle">Have questions about our program? We're here to help! Get in touch with our team for admissions, program information, or general inquiries.</p>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="content-section">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Admissions</h3>
+                    <p>Questions about applications, prerequisites, or the admissions process?</p>
+                    <a href="#contact-form" class="contact-link">Use Contact Form Below</a>
+                    <span class="response-time">Response within 24 hours</span>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>General Inquiries</h3>
+                    <p>General questions about the program, curriculum, or anything else?</p>
+                    <a href="#contact-form" class="contact-link">Use Contact Form Below</a>
+                    <span class="response-time">Response within 24 hours</span>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">💰</div>
+                    <h3>Tuition & Financing</h3>
+                    <p>Questions about pricing, payment plans, or scholarship opportunities?</p>
+                    <a href="#contact-form" class="contact-link">Use Contact Form Below</a>
+                    <span class="response-time">Response within 24 hours</span>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🛠️</div>
+                    <h3>Technical Support</h3>
+                    <p>Having trouble with the website or need technical assistance?</p>
+                    <a href="#contact-form" class="contact-link">Use Contact Form Below</a>
+                    <span class="response-time">Response within 24 hours</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="content-section" style="background-color: var(--bg-secondary);" id="contact-form">
+        <div class="container">
+            <h2 class="section-title">Send Us a Message</h2>
+            <div class="contact-form-container">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactName">Full Name *</label>
+                            <input type="text" id="contactName" name="contactName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input type="email" id="contactEmail" name="contactEmail" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone" name="contactPhone">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <select id="contactSubject" name="contactSubject" required>
+                                <option value="">Select a subject</option>
+                                <option value="admissions">Admissions Questions</option>
+                                <option value="program">Program Information</option>
+                                <option value="tuition">Tuition & Financing</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Message *</label>
+                        <textarea id="contactMessage" name="contactMessage" rows="6" required placeholder="Please provide as much detail as possible so we can help you effectively..."></textarea>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="contactNewsletter" name="contactNewsletter">
+                            <span class="checkmark"></span>
+                            I'd like to receive updates about the program and design industry news
+                        </label>
+                    </div>
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                        <p class="form-note">We'll respond to your message within 24 hours during business days.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Hours -->
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Office Hours & Response Times</h2>
+            <div class="office-hours-grid">
+                <div class="hours-card">
+                    <h3>📅 Business Hours</h3>
+                    <div class="hours-details">
+                        <p><strong>Monday - Friday:</strong> 9:00 AM - 6:00 PM EST</p>
+                        <p><strong>Saturday:</strong> 10:00 AM - 2:00 PM EST</p>
+                        <p><strong>Sunday:</strong> Closed</p>
+                    </div>
+                </div>
+                <div class="hours-card">
+                    <h3>⚡ Response Times</h3>
+                    <div class="hours-details">
+                        <p><strong>Email:</strong> Within 24 hours</p>
+                        <p><strong>Admissions:</strong> Within 12 hours</p>
+                        <p><strong>Urgent:</strong> Same day (business hours)</p>
+                    </div>
+                </div>
+                <div class="hours-card">
+                    <h3>📞 Phone Support</h3>
+                    <div class="hours-details">
+                        <p><strong>Available:</strong> By appointment only</p>
+                        <p><strong>Duration:</strong> 15-30 minutes</p>
+                        <p><strong>Schedule:</strong> <a href="#contact-form">Request a call</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Quick Links -->
+    <section class="content-section" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="section-title">Quick Answers</h2>
+            <div class="quick-answers">
+                <div class="answer-category">
+                    <h3>🎓 Admissions</h3>
+                    <ul>
+                        <li><a href="faq.html#admissions">Do I need prior design experience?</a></li>
+                        <li><a href="faq.html#admissions">What are the admission requirements?</a></li>
+                        <li><a href="faq.html#admissions">How competitive is admissions?</a></li>
+                        <li><a href="admissions.html">View full admissions process</a></li>
+                    </ul>
+                </div>
+                <div class="answer-category">
+                    <h3>💰 Tuition</h3>
+                    <ul>
+                        <li><a href="faq.html#tuition">What does the program cost?</a></li>
+                        <li><a href="faq.html#tuition">Are scholarships available?</a></li>
+                        <li><a href="faq.html#tuition">What's included in tuition?</a></li>
+                        <li><a href="tuition.html">View pricing details</a></li>
+                    </ul>
+                </div>
+                <div class="answer-category">
+                    <h3>📚 Program</h3>
+                    <ul>
+                        <li><a href="faq.html#program">How long is the program?</a></li>
+                        <li><a href="faq.html#program">What will I learn?</a></li>
+                        <li><a href="faq.html#program">Can I work while taking this?</a></li>
+                        <li><a href="curriculum.html">View detailed curriculum</a></li>
+                    </ul>
+                </div>
+                <div class="answer-category">
+                    <h3>🛠️ Technical</h3>
+                    <ul>
+                        <li><a href="faq.html#technical">What computer do I need?</a></li>
+                        <li><a href="faq.html#technical">Do I need to buy Figma?</a></li>
+                        <li><a href="faq.html#technical">What if I miss a session?</a></li>
+                        <li><a href="faq.html">View all technical FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media -->
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Follow Us</h2>
+            <div class="social-links">
+                <a href="#" class="social-link">
+                    <span class="social-icon">🐦</span>
+                    <span class="social-text">Twitter</span>
+                </a>
+                <a href="#" class="social-link">
+                    <span class="social-icon">💼</span>
+                    <span class="social-text">LinkedIn</span>
+                </a>
+                <a href="#" class="social-link">
+                    <span class="social-icon">📸</span>
+                    <span class="social-text">Instagram</span>
+                </a>
+                <a href="#" class="social-link">
+                    <span class="social-icon">📺</span>
+                    <span class="social-text">YouTube</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Full-Stack Designer</h3>
+                    <p>Cohort-based Figma bootcamp for aspiring product designers.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Program</h4>
+                    <ul>
+                        <li><a href="program.html">Overview</a></li>
+                        <li><a href="curriculum.html">Curriculum</a></li>
+                        <li><a href="instructors.html">Instructors</a></li>
+                        <li><a href="cohorts.html">Schedule</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Admissions</h4>
+                    <ul>
+                        <li><a href="admissions.html">Apply</a></li>
+                        <li><a href="tuition.html">Tuition</a></li>
+                        <li><a href="policies.html">Policies</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="https://ashwink.xyz" target="_blank">Instructor Portfolio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Full-Stack Designer Bootcamp. All rights reserved.</p>
+                <p><a href="policies.html">Non-commercial use policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
